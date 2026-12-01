@@ -1,0 +1,18 @@
+.venv/
+.tools/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+dist/
+build/
+
+# Local install and runtime state
+config.toml
+.auto-transcribe/
+logs/
+
+# Zip junk and Finder files
+__MACOSX/
+.DS_Store

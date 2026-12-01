@@ -1,0 +1,4 @@
+# Copied to ~/.auto-transcribe/config.toml during setup.
+# You should never need to edit this.
+
+watch_folder = "~/Downloads/nursing/Lecture Uploads"

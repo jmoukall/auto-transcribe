@@ -1,0 +1,29 @@
+[project]
+name = "auto-transcribe"
+version = "0.1.0"
+description = "Watch a folder, match lecture exports to NotebookLM by course number, and upload a transcript."
+requires-python = ">=3.11"
+dependencies = [
+    "notebooklm-py[browser,headless,cookies]>=0.8.4",
+    "watchdog>=4.0",
+    "faster-whisper>=1.1",
+    "mlx-whisper>=0.4",
+    "numpy>=2.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+auto-transcribe = "auto_transcribe.__main__:main"
+
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
